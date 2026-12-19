@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bind_cmd",
+  "version": "${version}",
+  "name": "BindCommands (UNOFFICIAL)",
+  "description": "Easily bind Minecraft commands to keyboard keys.",
+  "authors": [
+    "kalucky0"
+  ],
+  "contact": {
+    "homepage": "https://immortaldevs.net/",
+    "sources": "https://github.com/JustHari01/BindCommands-1.20.1-Fabric-Backport",
+    "issues": "https://github.com/JustHari01/BindCommands-1.20.1-Fabric-Backport/issues"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.com/invite/wmMa47n"
+      },
+      "update_checker": false
+    }
+  },
+  "license": "MIT",
+  "icon": "assets/bindcmd/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.immortaldevs.bindcmd.BindCmdModKt::init"
+    ],
+    "modmenu": [
+      "net.immortaldevs.bindcmd.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabric": "*",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*",
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "modmenu": "*"
+  }
+}
